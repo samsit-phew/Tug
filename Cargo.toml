@@ -1,0 +1,11 @@
+[package]
+name = "tug"
+version = "0.1.0"
+edition = "2024"
+description = "Tiny User Group chat — a zero-dependency Rust group chat server"
+
+# ─── ZERO dependencies ───────────────────────────────────────────────
+# Everything is built on top of `std` only: TCP sockets, file I/O,
+# string manipulation, and threading.  No serde, no tokio, no actix.
+# Pure. Fucking. Rust.
+[dependencies]
