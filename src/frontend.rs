@@ -423,5 +423,6 @@ pub fn logo_png() -> &'static [u8] {
     // Base64-encoded in the source, decoded at compile time... actually
     // we just store raw bytes to keep it simple and fast at runtime.
     // The logo is served at /logo.png by the frontend server.
-    include_bytes!("../../upload/logo.png")
+    include_bytes!("../assets/logo.png")
 }
+
